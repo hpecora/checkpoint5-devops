@@ -16,9 +16,14 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Show repo tree (debug)
+        run: |
+          pwd
+          ls -la
+          ls -la checkpoint-api || true
+
       - name: Build with Maven
-        working-directory: checkpoint-api
-        run: mvn clean package -DskipTests
+        run: mvn -B -DskipTests -f checkpoint-api/pom.xml package
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
@@ -44,5 +49,5 @@ jobs:
       - name: Deploy to Azure Web App
         uses: azure/webapps-deploy@v3
         with:
-          app-name: 'checkpoint-api'   # nome exato do seu App Service
+          app-name: 'checkpoint-api'
           package: '*.jar'
