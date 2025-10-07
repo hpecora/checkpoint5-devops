@@ -1,0 +1,14 @@
+# Java / Maven
+target/
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivo sensível
+src/main/resources/application.properties
