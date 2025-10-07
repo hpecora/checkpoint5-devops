@@ -1,0 +1,6 @@
+br\fiap\checkpointapi\config\CorsConfig.class
+br\fiap\checkpointapi\CheckpointApiApplication.class
+br\fiap\checkpointapi\config\CorsConfig$1.class
+br\fiap\checkpointapi\repository\ProdutoRepository.class
+br\fiap\checkpointapi\web\ProdutoController.class
+br\fiap\checkpointapi\domain\Produto.class
